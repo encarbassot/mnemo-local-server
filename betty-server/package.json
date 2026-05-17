@@ -1,0 +1,32 @@
+{
+  "name": "@local-server/core",
+  "version": "0.2.0",
+  "description": "Local-first AI platform with optional tunnel connectivity",
+  "type": "module",
+  "bin": {
+    "clawbot-local": "./bin/clawbot-local.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "cli": "node ./bin/clawbot-local.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@clawbot/core": "workspace:*",
+    "blessed": "^0.1.81",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "multer": "^2.1.1",
+    "rivescript": "^2.2.0"
+  },
+  "keywords": [
+    "local-first",
+    "ollama",
+    "self-hosted",
+    "homelab",
+    "private-cloud"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,55 @@
+! version = 2.0
+
++ how are you
++ how are you doing
++ how do you feel
+- Running great, all systems go.
+- Good! Ready when you are.
+- All good in here.
+
++ good morning
++ morning
+- Good morning! Hope the road ahead looks good.
+- Morning! Ready for a new day.
+
++ good night
++ goodnight
++ good night betty
+- Good night! Rest well.
+- Night night. I'll be here when you need me.
+
++ good afternoon
++ afternoon
+- Good afternoon! How's the day going?
+
++ what is your name
++ what['s| is] your name
++ who are you
+- I'm Betty, your van assistant.
+- Betty. Built to keep you company on the road.
+
++ who made you
++ who built you
++ who created you
+- Eloi built me. I live in the van.
+
++ thank you
++ thanks
++ thank you betty
+- Anytime.
+- Of course.
+- Happy to help.
+
++ [you are|you're] [so |very |pretty |quite ]*(good|great|awesome|amazing|cool|smart|the best)
+- Thanks, that means a lot!
+- I try my best.
+
++ hello
++ hi
++ hey
++ hi betty
++ hey betty
++ hello betty
+- Hey! What do you need?
+- Hi there.
+- Hello!

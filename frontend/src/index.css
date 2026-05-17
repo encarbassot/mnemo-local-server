@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Scan elio-react-components source for Tailwind classes */
+@source "../../elio-react-components/components";
+
+@theme {
+  --color-elio-primary:  #4ade80;
+  --color-elio-danger:   #ef4444;
+  --color-elio-bg:       #0d0d0d;
+  --color-elio-surface:  #111111;
+  --color-elio-raised:   #1a1a1a;
+  --color-elio-border:   #1e293b;
+  --color-elio-text:     #e2e8f0;
+  --color-elio-muted:    #475569;
+}

@@ -1,0 +1,26 @@
+! version = 2.0
+
++ where are we going
++ where [are we|we are] headed
++ what is our destination
+- Navigation isn't connected yet. Check your maps app.
+- I don't have nav hooked up yet, but I'm working on it.
+
++ how long until we arrive
++ when [do we|will we] arrive
++ how long [left|to go|until destination]
+- Can't say yet — navigation isn't connected.
+- No nav data yet. Your maps app will know.
+
++ what is our speed
++ how fast [are we going|are we|am i going]
++ current speed
+- Speed sensor not connected yet.
+
++ what is the temperature [inside|in the van|in here]
++ how [hot|cold|warm] is it [inside|in here|in the van]
+- Interior sensors not connected yet.
+
++ turn on the [lights|heating|air conditioning|music|fan]
++ turn off the [lights|heating|air conditioning|music|fan]
+- Device control isn't set up yet. Coming soon.

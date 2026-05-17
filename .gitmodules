@@ -1,0 +1,3 @@
+[submodule "elio-react-components"]
+	path = elio-react-components
+	url = https://github.com/encarbassot/elio-react-components.git

@@ -1,0 +1,73 @@
+.zone {
+  border: 1px dashed #1e293b;
+  margin: 8px 14px;
+  padding: 16px;
+  cursor: pointer;
+  transition: border-color 120ms ease, background 120ms ease;
+  flex-shrink: 0;
+}
+
+.zone:hover { border-color: #334155; }
+
+.zoneDragging {
+  border-color: #4ade80;
+  background: rgba(74, 222, 128, 0.04);
+}
+
+.hidden { display: none; }
+
+.hint {
+  display: block;
+  text-align: center;
+  font-size: 11px;
+  color: #334155;
+  user-select: none;
+}
+
+/* ── Progress list ────────────────────────────────────────────────────────── */
+
+.progressList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.progressItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.progressName {
+  font-size: 11px;
+  color: #64748b;
+  min-width: 0;
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.progressTrack {
+  width: 120px;
+  height: 2px;
+  background: #1e293b;
+  flex-shrink: 0;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: #4ade80;
+  border-radius: 2px;
+  transition: width 100ms ease;
+}
+
+.progressPct {
+  font-size: 10px;
+  color: #334155;
+  width: 28px;
+  text-align: right;
+  flex-shrink: 0;
+}

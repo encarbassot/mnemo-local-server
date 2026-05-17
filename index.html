@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="loading">
+        <div class="bar-row"><span class="bar-label">STT</span><span id="stt-bar" class="bar"></span><span id="stt-pct" class="bar-pct">  0%</span></div>
+        <div class="bar-row"><span class="bar-label">TTS</span><span id="tts-bar" class="bar"></span><span id="tts-pct" class="bar-pct">  0%</span></div>
+      </div>
+      <div id="console"></div>
+      <div id="input-row">
+        <span class="prompt">&gt;</span>
+        <input id="text-input" type="text" placeholder="type or hold SPACE to talk" autocomplete="off" />
+      </div>
+
+      <div id="config-bar">
+        <div class="config-item">
+          <label>model:</label>
+          <select id="model-select">
+            <option>Qwen 2B</option>
+            <option>SmolLM 1.7B</option>
+          </select>
+        </div>
+        <div class="config-item">
+          <label>personality:</label>
+          <select id="personality-select">
+            <option>helpful</option>
+            <option>concise</option>
+            <option>curious</option>
+            <option>dev</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="status"></div>
+    </div>
+
+    <button id="cog" style="display:none">⚙</button>
+
+    <div id="modal-backdrop"></div>
+    <div id="settings-modal" style="display:none">
+
+      <div id="mode-section">
+        <div class="modal-title">mode &mdash; <span id="modal-mode-label"></span></div>
+        <div id="mode-list"></div>
+      </div>
+
+      <div class="modal-divider"></div>
+
+      <div id="voice-section">
+        <div class="modal-title">voice</div>
+        <div id="voice-list"></div>
+      </div>
+
+      <div class="modal-hint">↑↓ change · ESC close</div>
+    </div>
+
+    <script src="sketch.js"></script>
+  </body>
+</html>

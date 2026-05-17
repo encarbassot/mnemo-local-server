@@ -1,0 +1,130 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 8px;
+  padding: 14px;
+}
+
+.empty {
+  padding: 40px 16px;
+  color: #334155;
+  font-size: 12px;
+  text-align: center;
+}
+
+/* ── Card ─────────────────────────────────────────────────────────────────── */
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 8px 8px;
+  background: #111;
+  border: 1px solid #1a1a1a;
+  border-radius: 0;
+  cursor: pointer;
+  transition: border-color 120ms ease, background 120ms ease;
+  min-height: 88px;
+  overflow: hidden;
+  text-align: center;
+  gap: 4px;
+}
+
+.card:hover {
+  border-color: #2a2a2a;
+  background: #141414;
+}
+
+.cardSelected {
+  border-color: #4ade80;
+}
+
+.cardSelected:hover {
+  border-color: #4ade80;
+}
+
+.icon {
+  font-size: 1.8rem;
+  line-height: 1;
+  display: block;
+  user-select: none;
+}
+
+.name {
+  font-size: 11px;
+  color: #e2e8f0;
+  word-break: break-all;
+  line-height: 1.3;
+  max-width: 100%;
+}
+
+.meta {
+  font-size: 10px;
+  color: #334155;
+  margin-top: auto;
+}
+
+/* ── Rename input ─────────────────────────────────────────────────────────── */
+
+.renameInput {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #4ade80;
+  color: #e2e8f0;
+  font-family: inherit;
+  font-size: 11px;
+  outline: none;
+  text-align: center;
+  width: 100%;
+  padding: 1px 2px;
+}
+
+.cardPinned {
+  border-color: #4ade8044;
+}
+.cardPinned:hover {
+  border-color: #4ade8077;
+}
+.cardPinned .cardActions {
+  opacity: 1;
+}
+
+.cardDropTarget {
+  border-color: #4ade80;
+  background: #142016;
+}
+
+/* ── Context menu ─────────────────────────────────────────────────────────── */
+
+.contextMenu {
+  position: fixed;
+  z-index: 40;
+  min-width: 180px;
+  background: #0f1311;
+  border: 1px solid #24382b;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+  padding: 4px;
+}
+
+.contextMenuItem {
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: #cbd5e1;
+  text-align: left;
+  font-size: 12px;
+  font-family: inherit;
+  padding: 7px 9px;
+  cursor: pointer;
+}
+
+.contextMenuItem:hover {
+  background: #142016;
+  color: #4ade80;
+}
+
+.contextMenuItemDanger:hover {
+  background: #231414;
+  color: #ef4444;
+}
